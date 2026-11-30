@@ -2,6 +2,7 @@
 
 This repository contains two NetPulse persistence variants and a React frontend.
 
+- `fastapi/` - standalone in-memory FastAPI implementation.
 - `netpluse_sql/` - FastAPI with MySQL and Alembic.
 - `netplusse_mongodb/` - FastAPI with MongoDB collections and indexes.
 - `frontend/` - React + Vite dashboard for the NetPulse API.
