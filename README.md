@@ -1,18 +1,32 @@
-# NetPulse
+# Phase 4 NetPulse Capstone
 
-A FastAPI and React network-monitoring monorepo.
+This repository contains two NetPulse persistence variants and a React frontend.
 
-## Run
+- `netpluse_sql/` - FastAPI with MySQL and Alembic.
+- `netplusse_mongodb/` - FastAPI with MongoDB collections and indexes.
+- `frontend/` - React + Vite dashboard for the NetPulse API.
 
-Backend:
+## Run the SQL variant
 
 ```bash
-cd backend
-../.venv/bin/python -m pip install -r requirements.txt
-../.venv/bin/python -m uvicorn app.main:app --reload --port 8000
+cd netpluse_sql
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+uvicorn app.main:app --reload --port 8000
 ```
 
-Frontend:
+## Run the MongoDB variant
+
+```bash
+cd netplusse_mongodb
+python -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+uvicorn app.main:app --reload --port 8000
+```
+
+## Run the frontend
 
 ```bash
 cd frontend
@@ -20,13 +34,11 @@ npm install
 npm run dev
 ```
 
-Open `http://localhost:5173` and the API docs at `http://localhost:8000/docs`.
+Open `http://localhost:5173`. The API will run at `http://localhost:8000`.
 
 ## Verify
 
 ```bash
-cd backend
-../.venv/bin/python -m pytest -q
-cd ../frontend
-npm run build
+cd netplusse_mongodb && python -m pytest -q
+cd ../frontend && npm run build
 ```

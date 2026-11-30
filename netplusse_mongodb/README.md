@@ -1,6 +1,6 @@
-# NetPulse
+# NetPulse MongoDB
 
-A layered FastAPI device-monitoring API with an in-memory baseline and optional MySQL or MongoDB persistence.
+A layered FastAPI device-monitoring API with in-memory baseline tests and MongoDB collection/index persistence.
 
 ## Start
 
